@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>sincc</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #0f172a 100%);
+      color: #e2e8f0;
+    }
+    .card {
+      text-align: center;
+      padding: 48px 56px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    }
+    .logo {
+      width: 72px; height: 72px; margin: 0 auto 20px;
+      border-radius: 18px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 34px; font-weight: 700; color: #fff;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+    }
+    h1 { font-size: 32px; letter-spacing: 2px; margin-bottom: 8px; }
+    p { color: #94a3b8; font-size: 15px; }
+    .dot {
+      display: inline-block; width: 8px; height: 8px; margin-right: 6px;
+      border-radius: 50%; background: #22c55e;
+      box-shadow: 0 0 8px #22c55e;
+      vertical-align: middle;
+    }
+    .status { margin-top: 24px; font-size: 13px; color: #64748b; }
+    footer { position: fixed; bottom: 16px; width: 100%; text-align: center; font-size: 12px; color: #475569; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">S</div>
+    <h1>sincc</h1>
+    <p>个人文件中转站</p>
+    <div class="status"><span class="dot"></span>运行中</div>
+  </div>
+  <footer>&copy; <span id="y"></span> sincc.loc.cc</footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
